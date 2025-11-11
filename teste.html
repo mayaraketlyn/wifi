@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minha Marca - Site Vitrine</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Poppins', sans-serif; line-height:1.6; background:#f0f4f8; color:#333; scroll-behavior: smooth; }
+
+/* Container */
+.container { width:90%; max-width:1200px; margin:auto; }
+
+/* Header */
+header { background:#1a73e8; color:#fff; padding:15px 0; position:sticky; top:0; z-index:1000; box-shadow:0 2px 5px rgba(0,0,0,0.2); }
+header .logo { font-size:1.8rem; font-weight:700; display:inline-block; }
+header nav { display:inline-block; float:right; }
+header nav ul { list-style:none; }
+header nav ul li { display:inline-block; margin-left:20px; }
+header nav ul li a { color:#fff; text-decoration:none; font-weight:500; transition:0.3s; }
+header nav ul li a:hover, header nav ul li a.active { text-decoration:underline; }
+
+/* Hero */
+.hero { background:linear-gradient(rgba(26,115,232,0.8), rgba(26,115,232,0.8)), url('https://images.unsplash.com/photo-1581091215366-5c7a1dcf3de0?auto=format&fit=crop&w=1470&q=80') center/cover no-repeat; color:#fff; text-align:center; padding:100px 0; position:relative; }
+.hero h2 { font-size:2.5rem; margin-bottom:20px; opacity:0; animation:fadeIn 1s forwards; }
+.hero p { font-size:1.2rem; margin-bottom:30px; opacity:0; animation:fadeIn 1.5s forwards; }
+.hero .btn { padding:15px 30px; font-size:1.1rem; border-radius:8px; background:#ffca28; color:#1a73e8; font-weight:700; transition:0.3s; }
+.hero .btn:hover { background:#ffc107; color:#0d47a1; }
+
+/* Sections */
+section { padding:80px 0; }
+h2.section-title { font-size:2rem; margin-bottom:50px; text-align:center; position:relative; }
+h2.section-title::after { content:""; width:60px; height:4px; background:#1a73e8; display:block; margin:15px auto 0; border-radius:2px; }
+
+/* Services */
+.services .cards { display:flex; flex-wrap:wrap; gap:30px; justify-content:center; }
+.card { background:#fff; border-radius:15px; padding:25px; width:280px; box-shadow:0 10px 20px rgba(0,0,0,0.1); text-align:center; transition:0.3s; opacity:0; animation:fadeInUp 1s forwards; }
+.card:hover { transform:translateY(-10px); }
+.card i { font-size:2.5rem; color:#1a73e8; margin-bottom:15px; }
+.card h3 { margin-bottom:10px; color:#1a73e8; }
+
+/* About */
+.about { background:#e3f2fd; }
+.about p { max-width:800px; margin:20px auto; font-size:1.1rem; }
+
+/* Contact */
+.contact form { max-width:500px; margin:auto; display:flex; flex-direction:column; gap:15px; }
+input, textarea { padding:12px; border-radius:8px; border:1px solid #ccc; width:100%; font-size:1rem; }
+button { padding:12px 25px; border:none; border-radius:8px; background:#1a73e8; color:#fff; font-weight:700; cursor:pointer; transition:0.3s; }
+button:hover { background:#0d47a1; }
+
+/* Footer */
+footer { background:#1a73e8; color:#fff; text-align:center; padding:25px 0; }
+
+/* Responsividade */
+@media(max-width:768px) { header nav { float:none; text-align:center; margin-top:10px; } .services .cards { flex-direction:column; align-items:center; } }
+
+/* Animations */
+@keyframes fadeIn { to { opacity:1; } }
+@keyframes fadeInUp { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+</style>
+
+<!-- Font Awesome para ícones -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="container">
+    <h1 class="logo">Minha Marca</h1>
+    <nav>
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="container">
+    <h2>Transforme seu negócio na web!</h2>
+    <p>Sites profissionais, modernos e responsivos para qualquer tipo de negócio.</p>
+    <a href="#contato" class="btn">Peça seu orçamento</a>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services" id="servicos">
+  <div class="container">
+    <h2 class="section-title">Nossos Serviços</h2>
+    <div class="cards">
+      <div class="card" style="animation-delay:0.2s;">
+        <i class="fas fa-paint-brush"></i>
+        <h3>Design Personalizado</h3>
+        <p>Sites com identidade única, cores, fontes e estilo da sua marca.</p>
+      </div>
+      <div class="card" style="animation-delay:0.4s;">
+        <i class="fas fa-mobile-alt"></i>
+        <h3>Responsivo</h3>
+        <p>Seu site funciona perfeitamente em celulares, tablets e computadores.</p>
+      </div>
+      <div class="card" style="animation-delay:0.6s;">
+        <i class="fas fa-shopping-cart"></i>
+        <h3>Pronto para vender</h3>
+        <p>Integração com vendas online ou pedidos via WhatsApp para qualquer negócio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="about" id="sobre">
+  <div class="container">
+    <h2 class="section-title">Sobre nós</h2>
+    <p>Somos especialistas em criar sites que destacam o seu negócio na internet. Nosso objetivo é entregar soluções modernas, funcionais e com design único, para que cada cliente se sinta especial e conectado com sua marca.</p>
+    <p>Atendemos desde pequenas empresas, lanchonetes e lojas até projetos maiores. Cada site é feito sob medida, pensando no público e na experiência do usuário.</p>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contato">
+  <div class="container">
+    <h2 class="section-title">Entre em contato</h2>
+    <form action="#" method="POST">
+      <input type="text" name="nome" placeholder="Seu nome" required>
+      <input type="email" name="email" placeholder="Seu e-mail" required>
+      <textarea name="mensagem" placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <p>© 2025 Minha Marca. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+</body>
+</html>

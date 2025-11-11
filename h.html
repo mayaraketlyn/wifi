@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loja Fictícia - Site Vitrine</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Poppins', sans-serif; background:#fff8f0; color:#333; scroll-behavior:smooth; }
+
+/* Container */
+.container { width:90%; max-width:1200px; margin:auto; }
+
+/* Header */
+header { background:#ff6f61; color:#fff; padding:15px 0; position:sticky; top:0; z-index:1000; box-shadow:0 3px 6px rgba(0,0,0,0.1);}
+header .logo { font-size:1.8rem; font-weight:700; display:inline-block; }
+header nav { display:inline-block; float:right; }
+header nav ul { list-style:none; }
+header nav ul li { display:inline-block; margin-left:20px; }
+header nav ul li a { color:#fff; text-decoration:none; font-weight:500; transition:0.3s;}
+header nav ul li a:hover, header nav ul li a.active { text-decoration:underline; }
+
+/* Hero */
+.hero { background:linear-gradient(rgba(255,111,97,0.7), rgba(255,111,97,0.7)), url('https://images.unsplash.com/photo-1606813902686-23548a1c2bdb?auto=format&fit=crop&w=1470&q=80') center/cover no-repeat; color:#fff; text-align:center; padding:120px 0; }
+.hero h2 { font-size:2.8rem; margin-bottom:20px; }
+.hero p { font-size:1.2rem; margin-bottom:30px; }
+.hero .btn { padding:15px 30px; font-size:1.1rem; border-radius:8px; background:#fff; color:#ff6f61; font-weight:700; transition:0.3s;}
+.hero .btn:hover { background:#ffd6cf; color:#ff6f61; }
+
+/* Sections */
+section { padding:80px 0; text-align:center; }
+h2.section-title { font-size:2rem; margin-bottom:50px; position:relative; }
+h2.section-title::after { content:""; width:60px; height:4px; background:#ff6f61; display:block; margin:15px auto 0; border-radius:2px; }
+
+/* Cards Produtos/Serviços */
+.cards { display:flex; flex-wrap:wrap; gap:30px; justify-content:center; }
+.card { background:#fff; border-radius:15px; padding:25px; width:280px; box-shadow:0 10px 20px rgba(0,0,0,0.1); transition:0.3s;}
+.card:hover { transform:translateY(-10px); }
+.card img { width:100%; border-radius:10px; margin-bottom:15px; }
+.card h3 { margin-bottom:10px; color:#ff6f61; }
+
+/* About */
+.about { background:#fff3e6; }
+.about p { max-width:800px; margin:20px auto; font-size:1.1rem; }
+
+/* Contact */
+.contact form { max-width:500px; margin:auto; display:flex; flex-direction:column; gap:15px; }
+input, textarea { padding:12px; border-radius:8px; border:1px solid #ccc; width:100%; font-size:1rem; }
+button { padding:12px 25px; border:none; border-radius:8px; background:#ff6f61; color:#fff; font-weight:700; cursor:pointer; transition:0.3s; }
+button:hover { background:#e05547; }
+
+/* Footer */
+footer { background:#ff6f61; color:#fff; text-align:center; padding:25px 0; }
+
+/* Responsivo */
+@media(max-width:768px) { header nav { float:none; text-align:center; margin-top:10px; } .cards { flex-direction:column; align-items:center; } }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="container">
+    <h1 class="logo">Loja Fictícia</h1>
+    <nav>
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="container">
+    <h2>Bem-vindo à Loja Fictícia!</h2>
+    <p>Exemplo de site vitrine moderno para mostrar produtos ou serviços.</p>
+    <a href="#contato" class="btn">Peça seu orçamento</a>
+  </div>
+</section>
+
+<!-- Produtos/Serviços -->
+<section class="services" id="produtos">
+  <div class="container">
+    <h2 class="section-title">Produtos em Destaque</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1606813902360-6aa9c79d35f1?auto=format&fit=crop&w=400&q=80" alt="Produto 1">
+        <h3>Produto Fictício 1</h3>
+        <p>Descrição rápida e fictícia do produto 1.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1606813902581-f35b7c22b4db?auto=format&fit=crop&w=400&q=80" alt="Produto 2">
+        <h3>Produto Fictício 2</h3>
+        <p>Descrição rápida e fictícia do produto 2.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1606813902723-8cf2d1e6b1f9?auto=format&fit=crop&w=400&q=80" alt="Produto 3">
+        <h3>Produto Fictício 3</h3>
+        <p>Descrição rápida e fictícia do produto 3.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sobre -->
+<section class="about" id="sobre">
+  <div class="container">
+    <h2 class="section-title">Sobre a Loja</h2>
+    <p>Este é um exemplo fictício de loja. Serve para mostrar como seu negócio pode aparecer online com design moderno, cores agradáveis e navegação simples para os clientes.</p>
+  </div>
+</section>
+
+<!-- Contato -->
+<section class="contact" id="contato">
+  <div class="container">
+    <h2 class="section-title">Contato</h2>
+    <form action="#" method="POST">
+      <input type="text" name="nome" placeholder="Seu nome" required>
+      <input type="email" name="email" placeholder="Seu e-mail" required>
+      <textarea name="mensagem" placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <p>© 2025 Loja Fictícia - Site Modelo</p>
+  </div>
+</footer>
+
+</body>
+</html>

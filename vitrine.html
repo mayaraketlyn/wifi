@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Site Vitrine - Modelo</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* Reset básico */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Poppins', sans-serif; background:#f5f5f5; color:#333; }
+
+/* Container */
+.container { width:90%; max-width:1200px; margin:auto; }
+
+/* Header */
+header { background:#1a73e8; color:#fff; padding:15px 0; position:sticky; top:0; z-index:1000; }
+header .logo { font-size:1.8rem; font-weight:700; display:inline-block; }
+header nav { display:inline-block; float:right; }
+header nav ul { list-style:none; }
+header nav ul li { display:inline-block; margin-left:20px; }
+header nav ul li a { color:#fff; text-decoration:none; font-weight:500; }
+header nav ul li a.active, header nav ul li a:hover { text-decoration:underline; }
+
+/* Hero */
+.hero { background:#e0f0ff; text-align:center; padding:80px 0; }
+.hero h2 { font-size:2rem; margin-bottom:20px; }
+.hero p { font-size:1.1rem; margin-bottom:30px; }
+.btn { display:inline-block; background:#1a73e8; color:#fff; padding:12px 25px; border-radius:5px; text-decoration:none; font-weight:600; }
+.btn:hover { background:#155ab6; }
+
+/* Seções */
+section { padding:60px 0; text-align:center; }
+h2.section-title { font-size:1.8rem; margin-bottom:40px; }
+.cards { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+.card { background:#fff; padding:20px; width:250px; border-radius:10px; box-shadow:0 4px 6px rgba(0,0,0,0.1); transition:0.3s; }
+.card:hover { transform:translateY(-5px); }
+
+/* Contact */
+form { max-width:500px; margin:auto; display:flex; flex-direction:column; gap:15px; }
+input, textarea { padding:12px; border-radius:5px; border:1px solid #ccc; width:100%; }
+button { padding:12px 25px; border:none; border-radius:5px; background:#1a73e8; color:#fff; font-weight:600; cursor:pointer; }
+button:hover { background:#155ab6; }
+
+/* Footer */
+footer { background:#1a73e8; color:#fff; text-align:center; padding:20px 0; }
+
+/* Responsivo */
+@media(max-width:768px) { header nav { float:none; text-align:center; margin-top:10px; } .cards { flex-direction:column; align-items:center; } }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="container">
+    <h1 class="logo">Minha Marca</h1>
+    <nav>
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="container">
+    <h2>Exemplo de Site Vitrine</h2>
+    <p>Mostre seu negócio online com um site moderno e profissional.</p>
+    <a href="#contato" class="btn">Entre em contato</a>
+  </div>
+</section>
+
+<!-- Serviços simulados -->
+<section class="services" id="servicos">
+  <div class="container">
+    <h2 class="section-title">Nossos Serviços</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Produto/Serviço 1</h3>
+        <p>Descrição rápida do serviço ou produto que sua empresa oferece.</p>
+      </div>
+      <div class="card">
+        <h3>Produto/Serviço 2</h3>
+        <p>Descrição rápida do serviço ou produto que sua empresa oferece.</p>
+      </div>
+      <div class="card">
+        <h3>Produto/Serviço 3</h3>
+        <p>Descrição rápida do serviço ou produto que sua empresa oferece.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sobre -->
+<section class="about" id="sobre">
+  <div class="container">
+    <h2 class="section-title">Sobre Nós</h2>
+    <p>Exemplo de texto sobre a empresa. Aqui você pode mostrar a história, missão e valores do seu negócio.</p>
+  </div>
+</section>
+
+<!-- Contato -->
+<section class="contact" id="contato">
+  <div class="container">
+    <h2 class="section-title">Contato</h2>
+    <form action="#" method="POST">
+      <input type="text" name="nome" placeholder="Seu nome" required>
+      <input type="email" name="email" placeholder="Seu e-mail" required>
+      <textarea name="mensagem" placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <p>© 2025 Minha Marca - Site Modelo</p>
+  </div>
+</footer>
+
+</body>
+</html>

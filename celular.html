@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alta Fibra - Planos de Celular</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Poppins', sans-serif; line-height: 1.6; color: #333; background: #f5f5f5; }
+.container { width: 80%; max-width: 1300px; margin: auto; }
+
+header { background: #fff; color: #ff5100; padding: 8px 0; position: sticky; top: 0; z-index: 1000; }
+header .container { display: flex; align-items: center; justify-content: space-between; }
+header .logo { font-size: 1.5rem; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+header nav { display: flex; align-items: center; gap: 20px; }
+header nav ul { display: flex; list-style: none; gap: 25px; }
+header nav ul li a { color: #ff5100; text-decoration: none; font-weight: 500; transition: 0.3s; }
+header nav ul li a:hover { text-decoration: underline; }
+.btn-nav { background: #ff5100; color: #fff; padding: 10px 20px; border-radius: 6px; font-weight: 600; text-decoration: none; transition: 0.3s; }
+.btn-nav:hover { background: #ccc; }
+
+.hero { background: linear-gradient(135deg, #ff5100 0%, #ff6a00 100%); color: #fff; padding: 80px 20px; text-align: center; }
+.hero h2 { font-size: 2.5rem; margin-bottom: 10px; }
+.hero h3 { font-size: 1.3rem; font-weight: 400; }
+
+.planos { background: #fff; padding: 60px 20px; text-align: center; }
+.planos h2 { color: #ff5100; font-size: 2rem; margin-bottom: 30px; }
+.planos p.subtitulo { color: #666; margin-bottom: 50px; }
+
+.plano-carousel-wrapper { position: relative; display: flex; align-items: center; justify-content: center; }
+.plano-cards-scroll { display: flex; gap: 20px; overflow-x: auto; scroll-behavior: smooth; padding: 10px 0; scrollbar-width: none; -ms-overflow-style: none; }
+.plano-cards-scroll::-webkit-scrollbar { display: none; }
+
+.plano { flex: 0 0 auto; background: #ff5100; color: #fff; width: 250px; border-radius: 12px; padding: 25px 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.2); transition: transform 0.3s ease; }
+.plano:hover { transform: translateY(-6px); }
+.plano small { background: #fff; color: #ff5100; padding: 5px 12px; border-radius: 15px; font-weight: 600; font-size: 0.8rem; }
+.plano h3 { margin: 15px 0; font-size: 1.6rem; font-weight: 700; }
+.plano ul { text-align: left; list-style: none; margin: 15px 0 20px; padding: 0; }
+.plano ul li { margin-bottom: 8px; font-size: 0.95rem; }
+.plano ul li::before { content: "✔ "; color: #fff; }
+.plano .preco { font-size: 1.8rem; font-weight: 700; margin: 10px 0; }
+.plano .preco span { font-size: 1rem; font-weight: 400; }
+.plano a { display: inline-block; background: #fff; color: #ff5100; padding: 10px 20px; border-radius: 25px; font-weight: 600; text-decoration: none; transition: 0.3s; }
+.plano a:hover { background: #ffd8c2; }
+
+/* Botões de seta */
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: #ff5100;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#leftBtn { left: -20px; }
+#rightBtn { right: -20px; }
+
+/* Footer */  
+footer { background: #ff6a00; color: #fff; text-align: center; padding: 20px 0; margin-top: 40px; }  
+
+@media(max-width: 768px) {
+  .plano-cards-scroll { flex-direction: column; align-items: center; }
+  header .container { flex-direction: column; gap: 10px; }
+  .carousel-btn { display: none; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1 class="logo">Alta Fibra
+      <img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/wifi--v1.png" alt="wifi"/>
+    </h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="#about">Sobre</a></li>
+        <li><a href="#ajuda">Ajuda</a></li>
+        <li><a href="#services">Serviços</a></li>
+      </ul>
+      <a href="#orcamento" class="btn-nav">Peça seu orçamento</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="container hero-content">
+    <h3>As melhores ofertas para você</h3>
+    <h2>Planos de Celular Alta Fibra</h2>
+  </div>
+</section>
+
+<section class="planos" id="planos">
+  <div class="container">
+    <h2>Escolha o plano ideal para o seu dia a dia</h2>
+    <p class="subtitulo">Navegue, fale e conecte-se com quem você ama — sem travar e sem surpresas na conta.</p>
+
+    <div class="plano-carousel-wrapper">
+      <button class="carousel-btn" id="leftBtn">&#8592;</button>
+
+      <div class="plano-cards-scroll">
+        <div class="plano">
+          <small>1 chip</small>
+          <h3>3 GB</h3>
+          <ul>
+            <li>WhatsApp e Waze ilimitados</li>
+            <li>Chamadas ilimitadas</li>
+            <li>Sem fidelidade</li>
+          </ul>
+          <p class="preco">R$15,90 <span>/mês</span></p>
+          <a href="#">Contratar</a>
+        </div>
+        <div class="plano">
+          <small>1 chip</small>
+          <h3>6 GB</h3>
+          <ul>
+            <li>WhatsApp e Waze ilimitados</li>
+            <li>Revistas e jornais digitais</li>
+            <li>Chamadas ilimitadas</li>
+          </ul>
+          <p class="preco">R$29,90 <span>/mês</span></p>
+          <a href="#">Contratar</a>
+        </div>
+        <div class="plano">
+          <small>1 chip</small>
+          <h3>12 GB</h3>
+          <ul>
+            <li>Apps ilimitados</li>
+            <li>Chamadas ilimitadas</li>
+            <li>Fidelidade 12 meses</li>
+          </ul>
+          <p class="preco">R$42,90 <span>/mês</span></p>
+          <a href="#">Assinar</a>
+        </div>
+        <div class="plano">
+          <small>1 chip</small>
+          <h3>15 GB</h3>
+          <ul>
+            <li>Apps ilimitados</li>
+            <li>Chamadas ilimitadas</li>
+            <li>Fidelidade 12 meses</li>
+          </ul>
+          <p class="preco">R$52,90 <span>/mês</span></p>
+          <a href="#">Assinar</a>
+        </div>
+        <div class="plano">
+          <small>1 chip</small>
+          <h3>20 GB</h3>
+          <ul>
+            <li>WhatsApp, Instagram e Waze ilimitados</li>
+            <li>Chamadas ilimitadas</li>
+            <li>Fidelidade 12 meses</li>
+          </ul>
+          <p class="preco">R$64,90 <span>/mês</span></p>
+          <a href="#">Assinar</a>
+        </div>
+      </div>
+
+      <button class="carousel-btn" id="rightBtn">&#8594;</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2025 Alta Fibra. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script>
+const scrollContainer = document.querySelector('.plano-cards-scroll');
+const leftBtn = document.getElementById('leftBtn');
+const rightBtn = document.getElementById('rightBtn');
+
+const scrollAmount = 270; // largura aproximada de um card + gap
+
+leftBtn.addEventListener('click', () => {
+  scrollContainer.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+});
+
+rightBtn.addEventListener('click', () => {
+  scrollContainer.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+});
+</script>
+
+</body>
+</html>

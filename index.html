@@ -1,0 +1,469 @@
+<!DOCTYPE html>  
+<html lang="pt-BR">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Alta Fibra - Site Institucional</title>  
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">  
+<style>  
+/* Reset básico */  
+* { margin: 0; padding: 0; box-sizing: border-box; }  
+body { font-family: 'Poppins', sans-serif; line-height: 1.6; color: #333; background: #f5f5f5; }  
+  
+/* Container */  
+.container { width: 80%; max-width: 1300px; margin: auto; }  
+  
+/* Header */  
+header {  
+  background: #fff;  
+  color: #ff5100;  
+  padding: 8px 0;  
+  position: sticky;  
+  top: 0;  
+  z-index: 1000;  
+}  
+header .container {  
+  display: flex;  
+  align-items: center;  
+  justify-content: space-between;  
+}  
+header .logo {  
+  font-size: 1.5rem;  
+  font-weight: 700;  
+  display: flex;  
+  align-items: center;  
+  gap: 8px;  
+}  
+header nav {  
+  display: flex;  
+  align-items: center;  
+  gap: 20px;  
+}  
+header nav ul {  
+  display: flex;  
+  list-style: none;  
+  gap: 25px;  
+}  
+header nav ul li a {  
+  color: #ff5100;  
+  text-decoration: none;  
+  font-weight: 500;  
+  transition: 0.3s;  
+}  
+header nav ul li a:hover { text-decoration: underline; }  
+.btn-nav {  
+  background: #ff5100;  
+  color: #fff;  
+  padding: 10px 20px;  
+  border-radius: 6px;  
+  font-weight: 600;  
+  text-decoration: none;  
+  transition: 0.3s;  
+}  
+.btn-nav:hover { background: #ccc; }  
+  
+/* Hero com textura moderna */
+.hero {  
+  position: relative;  
+  background: linear-gradient(135deg, #ff5100 0%, #ff6a00 100%);  
+  overflow: hidden;  
+  padding:  0;  
+  display: flex;
+  align-items:stretch ;
+}  
+
+/* Adicionando textura com pseudo-elemento */
+.hero::before {  
+  content: "";  
+  position: absolute;  
+  top: 0;  
+  left: 0;  
+  width: 100%;  
+  height: 100%;  
+  background: url('https://www.transparenttextures.com/patterns/cubes.png');  
+  opacity: 0.9;  
+  pointer-events: none;  
+}  
+
+.hero .hero-content {  
+  position: relative;  
+  display: flex;  
+  align-items: center;  
+  justify-content: space-between;  
+  gap: 50px;  
+}  
+.hero .hero-text {  
+  text-align: left;  
+  max-width: 600px;  
+  color: #fff;  
+}  
+.hero .hero-text h2 {  
+  font-size: 2.5rem;  
+  margin-bottom: 15px;  
+  color: #fff;  
+}  
+.hero .hero-text p {  
+  font-size: 1.1rem;  
+  margin-bottom: 25px;  
+  color:#fff;  
+}  
+.hero .hero-image img {  
+  width: 400px;  
+  height: auto;  
+  border-radius: 10px;  
+  object-fit: cover;  
+  z-index: 2;  
+}  
+  
+.btn {  
+  display: inline-block;  
+  background:#fff;  
+  color: #e64B00;  
+  padding: 12px 25px;  
+  border-radius: 5px;  
+  text-decoration: none;  
+  font-weight: 600;  
+  transition: 0.3s;  
+}  
+.btn:hover { background: #ccc; }  
+  
+/* Sections */
+section { 
+  padding: 60px 0; 
+  text-align: center; 
+}
+
+.services h2, 
+.about h2, 
+.contact h2 { 
+  font-size: 1.8rem; 
+  margin-bottom: 40px; 
+  
+}
+
+/* Sobre Nós */
+.about {
+  background: #ff5100; /* fundo escuro */
+  color: #fff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 1.8rem;
+  color: #fff;
+  margin-bottom: 40px;
+}
+
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.about-text {
+  flex: 1 1 400px;
+  text-align: left;
+  line-height: 1.6;
+}
+
+.about-text p {
+  margin-bottom: 15px;
+  color: #ccc;
+}
+
+.about-image {
+  flex: 1 1 350px;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  transition: transform 0.3s;
+}
+
+.about-image img:hover {
+  transform: scale(1.03);
+}
+
+
+/* --- Estilo específico da seção de serviços --- */
+.services .cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+;
+}
+
+.services .card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-align: center;
+  flex: 1 1 220px;
+  max-width: 250px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-decoration: none;
+  color: inherit;
+  
+}
+
+.services .card:hover {
+  transform: translateY(-5px);
+  background-color: #fff;
+  
+  
+}
+
+.services .card h3 {
+  margin-bottom: 10px;
+  font-size: 1.3em;
+}
+
+.services .card p {
+  font-size: 0.95em;
+  color: #555;
+}
+
+.indique {
+  padding: 60px 20px;
+  background-color: #f5f5f5;
+  font-family: 'Poppins', sans-serif;
+}
+
+.indique h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #ff5100;
+  margin-bottom: 40px;
+}
+
+.indique-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.indique-image {
+  flex: 1;
+  text-align: right;
+}
+
+.indique-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.indique-text {
+  flex: 1;
+  min-width: 300px;
+  color: #333;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.btn-indique {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #ff5100;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-indique:hover {
+  background-color: #e24600;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .indique-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .indique-image {
+    text-align: center;
+  }
+}
+  
+/* Cards */  
+.cards { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }  
+.card { background:#ff5100; padding: 20px; width: 250px; border-radius: 10px;  transition: 0.3s; }  
+.card:hover { transform: translateY(-5px); }  
+.card h3 { margin-bottom: 10px; color:#ff5100; }
+  
+/* Contact Form */  
+form { max-width: 500px; margin: auto; display: flex; flex-direction: column; gap: 15px; }  
+input, textarea { padding: 12px; border-radius: 5px; border: 1px solid #ccc; width: 100%; }  
+button { width: fit-content; margin: auto; padding: 12px 25px; border: none; border-radius: 5px; background: #007bff; color: #fff; font-weight: 600; cursor: pointer; transition: 0.3s; }  
+button:hover { background: #ff6a00; }  
+  
+/* Footer */  
+footer { background: #ff6a00; color: #fff; text-align: center; padding: 20px 0; margin-top: 40px; }  
+  
+/* Responsividade */  
+@media(max-width: 768px) {  
+  header .container { flex-direction: column; gap: 10px; }  
+  header nav { flex-direction: column; gap: 15px; }  
+  header nav ul { flex-direction: column; gap: 15px; }  
+  .hero .hero-content { flex-direction: column; text-align: center; }  
+  .hero .hero-text { text-align: center; }  
+  .hero .hero-image img { max-width: 250px; margin-top: 20px; }  
+  .cards { flex-direction: column; align-items: center; }  
+}  
+</style>  
+</head>  
+<body>  
+  
+<!-- Header -->  
+<header>  
+  <div class="container">  
+    <h1 class="logo">Alta Fibra  
+      <img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/wifi--v1.png" alt="wifi"/>  
+    </h1>  
+    <nav>  
+      <ul>  
+        <li><a href="#home" class="active">Home</a></li>  
+        <li><a href="#about">Sobre</a></li>  
+        <li><a href="#ajuda">Ajuda</a></li>  
+        <li><a href="#services">Serviços</a></li>
+      </ul>  
+      <a href="#orcamento" class="btn-nav">Peça seu orçamento</a>  
+    </nav>  
+  </div>  
+</header>  
+  
+<!-- Hero / Home -->  
+<section class="hero" id="home">  
+  <div class="container hero-content">  
+    <div class="hero-text">  
+      <h2>Internet rápida, estável<br> e confiável</h2>  
+      <p>Conecte ao futuro com nosso serviço de internet de <br>alta velocidade e suporte 24HRS.</p>  
+      <a href="#contato" class="btn">Peça seu orçamento</a>  
+    </div>  
+    <div class="hero-image">  
+      <img src="Blue Bold Modern Fashion Coming Soon Poster (3).png" alt="Pessoa usando internet" />  
+    </div>  
+  </div>  
+</section>  
+  
+<!-- Services -->  
+<section class="services" id="services">
+  <div class="container">
+    <h2>Serviços mais procurados</h2>
+    <div class="cards">
+
+      <a href="2em1.html" class="card">
+        <h3>2 em 1</h3>
+        <p>Planos de celular + Internet fibra</p>
+      </a>
+
+      <a href="fibra.html" class="card">
+        <h3>Internet Fibra</h3>
+        <p>Para a sua casa</p>
+      </a>
+
+      <a href="celular.html" class="card">
+        <h3>Planos para Celular</h3>
+        <p>Para você e sua família</p>
+      </a>
+
+     
+
+    </div>
+  </div>
+</section>
+
+  
+<!-- About -->  
+<section class="about" id="about">
+  <div class="container">
+    <h2>Sobre Nós</h2>
+    <div class="about-content">
+      <div class="about-text">
+        <p>
+          A <strong>Alta Fibra</strong> é uma empresa dedicada a levar conexão de alta velocidade para todos.
+          Trabalhamos com tecnologia de ponta em internet fibra e planos de celular, oferecendo qualidade,
+          estabilidade e suporte personalizado para nossos clientes.
+        </p>
+        <p>
+          Nosso compromisso é garantir que você e sua família estejam sempre conectados com o melhor
+          desempenho e o atendimento que vocês merecem.
+        </p>
+      </div>
+      <div class="about-image">
+        <img src="ChatGPT Image 18 de out. de 2025, 21_58_09.png" alt="Equipe Alta Fibra">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="ajuda">
+  <div class="container">
+    <h2>Precisa de Ajuda para contratar ?</h2>
+    <div class="cards">
+
+      <a href="#" class="card">
+        <h3>Fale no whatssap</h3>
+        <p>Insira seus dados e inicie a conversa</p>
+      </a>
+
+      <a href="#" class="card">
+        <h3>Ligar Agora </h3>
+        <p>Contrate com um de nossos especialistas</p>
+      </a>
+
+      <a href="#" class="card">
+        <h3>Encontrar loja </h3>
+        <p>Visite uma loja Alta Fibra perto de você</p>
+      </a>
+
+      
+
+    </div>
+  </div>
+</section>
+
+<section class="indique" >
+  <div class="container">
+    
+    <div class="indique-content">
+      <div class="indique-text">
+        <h4>
+          Já é nosso cliente?
+        </h4>
+       <h2>Indique a Alta Fibra e<br> ganhe mensalidades grátis</h2>
+        <a href="#indicar" class="btn-nav">Quero Indicar</a>  
+      </div>
+      
+    </div>
+  </div>
+</section>
+  
+
+
+  
+
+<!-- Footer -->  
+<footer>  
+  <div class="container">  
+    <p>© 2025 Alta Fibra. Todos os direitos reservados.</p>  
+  </div>  
+</footer>  
+  
+</body>  
+</html>
